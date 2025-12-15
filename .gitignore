@@ -1,0 +1,60 @@
+# Environnements virtuels Python
+venv/
+env/
+.venv/
+ENV/
+
+# Fichiers de cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Packages/distributions
+*.egg
+*.egg-info/
+dist/
+build/
+pip-wheel-metadata/
+
+# Environnements et outils de développement
+.python-version
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Variables d'environnement (CRITIQUE!)
+.env
+.env.local
+*.env
+secrets/
+keys/
+
+# Fichiers de configuration sensible
+config.json
+credentials.json
+*.key
+*.pem
+
+# Ollama - modèles et données locales
+.ollama/
+models/
+ollama_logs/
+
+# Streamlit
+.streamlit/
+*.db
+
+# Système
+.DS_Store
+Thumbs.db
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
